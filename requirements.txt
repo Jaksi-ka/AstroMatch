@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+plotly
+pyswisseph
+geopy
+timezonefinder
+tzdata
+pydantic
+fpdf2
+pytest
